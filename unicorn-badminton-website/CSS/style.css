@@ -1,0 +1,114 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #222;
+  color: rgb(255, 255, 255);
+  padding: 20px;
+  text-align: center;
+}
+
+.dark {
+  background: #121212;
+  color: white;
+}
+
+.dark .navbar {
+  background: black;
+}
+
+.dark .card {
+  background: #1e1e1e;
+}
+
+.hero {
+  background: linear-gradient(to right, purple, magenta);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+
+.hero h2 {
+  font-size: 48px;
+}
+
+.hero button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: lightgreen;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.about {
+  background: #f5f5f5;
+}
+
+.dark .about,
+.dark .sessions,
+.dark .contact {
+  background: #1a1a1a;
+}
+
+.sessions {
+  background: #eaeaea;
+}
+
+.contact {
+  background: #f5f5f5;
+}
+  .contact-form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+
+.card {
+  background: white;
+  margin: 10px auto;
+  padding: 20px;
+  max-width: 300px;
+  border-radius: 8px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+@media (max-width: 768px) {
+
+  .nav-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .sessions-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero h2 {
+    font-size: 28px;
+  }
+
+}
